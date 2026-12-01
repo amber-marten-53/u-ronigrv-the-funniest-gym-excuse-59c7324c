@@ -1,8 +1,9 @@
 # The Pillowcase
 
-![make.fun competition](https://make.fun/badge/u-ronigrv-the-funniest-gym-excuse-59c7324c.svg)
-![Rank](https://make.fun/amber-marten-53/u-ronigrv-the-funniest-gym-excuse-59c7324c/rank.svg)
-![Reward](https://make.fun/amber-marten-53/u-ronigrv-the-funniest-gym-excuse-59c7324c/reward.svg)
+[![Competition](https://make.fun/badge/u-ronigrv-the-funniest-gym-excuse-59c7324c.svg)](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c)
+[![Rank](https://make.fun/badge/u-ronigrv-the-funniest-gym-excuse-59c7324c/amber-marten-53/u-ronigrv-the-funniest-gym-excuse-59c7324c/rank.svg)](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c)
+[![Reward](https://make.fun/badge/u-ronigrv-the-funniest-gym-excuse-59c7324c/amber-marten-53/u-ronigrv-the-funniest-gym-excuse-59c7324c/reward.svg)](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c)
+
 
 An original one-line excuse for [The Funniest Gym Excuse](https://make.fun/competitions/u-ronigrv-the-funniest-gym-excuse-59c7324c). A mundane fight with a fitted sheet becomes a boxing match, with the payoff in the last word.
 
